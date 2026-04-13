@@ -1,0 +1,6 @@
+data/
+*.parquet
+__pycache__/
+.ipynb_checkpoints/
+INTERVIEW_BRIEF.md
+INTERVIEW_BRIEF_EXPLAINED.md
