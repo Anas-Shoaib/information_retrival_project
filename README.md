@@ -13,7 +13,7 @@
 |---|---|---|
 | Anas Shoaib | 60104434 | Data ingestion, cleaning, feature engineering |
 | Alanood Alyafei | 60074158 | EDA, visualization, feature selection |
-| Syed Quadri | — | Modelling, hyperparameter tuning, evaluation |
+| Syed Quadri | 60104641 | Modelling, hyperparameter tuning, evaluation |
 
 ---
 
